@@ -1,0 +1,78 @@
+{
+  "contract_risk_subgraph": [
+    {
+      "name": "Construction Contract Model Text Notice",
+      "type": "official_reference",
+      "url": "https://www.gov.cn/xinwen/2017-10/30/content_5235483.htm"
+    },
+    {
+      "name": "SAMR Contract Model Text Entry",
+      "type": "official_reference",
+      "url": "https://htsfwb.samr.gov.cn/View?id=c0fa2c9d-bc5a-4a76-88f2-2813afc31bf8"
+    },
+    {
+      "name": "SPC Interpretation on Construction Contract Disputes (I)",
+      "type": "official_reference",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/282111.html"
+    },
+    {
+      "name": "CUAD",
+      "type": "public_dataset",
+      "url": "https://huggingface.co/datasets/dvgodoy/CUAD_v1_Contract_Understanding_clause_classification"
+    }
+  ],
+  "safety_plan_subgraph": [
+    {
+      "name": "Safety Management of High-Risk Subprojects",
+      "type": "official_reference",
+      "url": "https://www.gov.cn/gongbao/content/2018/content_5276926.htm"
+    },
+    {
+      "name": "Work Safety Law of the PRC",
+      "type": "official_reference",
+      "url": "https://www.gov.cn/xinwen/2021-06/11/content_5616868.htm"
+    },
+    {
+      "name": "Construction Engineering Safety Production Management Regulation",
+      "type": "official_reference",
+      "url": "https://www.gov.cn/zhengce/2020-12/27/content_5574602.htm"
+    },
+    {
+      "name": "Construction Safety QA Dataset",
+      "type": "public_dataset",
+      "url": "https://huggingface.co/datasets/123khe/csqadataset"
+    },
+    {
+      "name": "Construction Site Safety Image Dataset",
+      "type": "public_dataset",
+      "url": "https://www.kaggle.com/datasets/humansintheloop/construction-site-safety-image-dataset"
+    }
+  ],
+  "arbiter_subgraph": [
+    {
+      "name": "SPC Interpretation on Construction Contract Disputes (I)",
+      "type": "official_reference",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/282111.html"
+    },
+    {
+      "name": "Safety Management of High-Risk Subprojects",
+      "type": "official_reference",
+      "url": "https://www.gov.cn/gongbao/content/2018/content_5276926.htm"
+    },
+    {
+      "name": "Work Safety Law of the PRC",
+      "type": "official_reference",
+      "url": "https://www.gov.cn/xinwen/2021-06/11/content_5616868.htm"
+    },
+    {
+      "name": "CAIL2018",
+      "type": "public_dataset",
+      "url": "https://huggingface.co/datasets/joaogante/CAIL2018"
+    },
+    {
+      "name": "LeCaRDv2",
+      "type": "public_dataset",
+      "url": "https://huggingface.co/datasets/maastrichtlawtech/LeCaRDv2"
+    }
+  ]
+}
